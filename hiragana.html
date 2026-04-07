@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ひらがなランダム表示</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f8ff;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        #display {
+            font-size: 8rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 1.5rem;
+            min-height: 1.2em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        button {
+            font-size: 1.5rem;
+            padding: 15px 40px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px #2e7d32;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        button:active {
+            box-shadow: 0 0 #2e7d32;
+            transform: translateY(4px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="display">？</div>
+        <button onclick="showRandomHiragana()">次は何かな？</button>
+    </div>
+    <div style="margin-top: 20px;">
+        <a href="home.html" style="color: #666; text-decoration: none;">← もどる</a>
+    </div>
+
+    <script>
+        const hiragana = [
+            "あ", "い", "う", "え", "お",
+            "か", "き", "く", "け", "こ",
+            "さ", "し", "す", "せ", "そ",
+            "た", "ち", "つ", "て", "と",
+            "な", "に", "ぬ", "ね", "の",
+            "は", "ひ", "ふ", "へ", "ほ",
+            "ま", "み", "む", "め", "も",
+            "や", "ゆ", "よ",
+            "ら", "り", "る", "れ", "ろ",
+            "わ", "を", "ん"
+        ];
+
+        function showRandomHiragana() {
+            const displayDiv = document.getElementById('display');
+            
+            // ランダムに配列から1つ選ぶ
+            const randomIndex = Math.floor(Math.random() * hiragana.length);
+            const selected = hiragana[randomIndex];
+            
+            // 画面に表示
+            displayDiv.textContent = selected;
+        }
+    </script>
+</body>
+</html>
