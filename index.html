@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あいうえお・アイウエオ</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #e3f2fd;
+        }
+
+        h1 {
+            color: #1976d2;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .menu-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .menu-card {
+            text-decoration: none;
+            width: 200px;
+            padding: 40px 20px;
+            border-radius: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            border: 4px solid white;
+        }
+
+        /* ひらがなボタンの色 */
+        .hiragana-btn {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        /* カタカナボタンの色 */
+        .katakana-btn {
+            background-color: #ff9800;
+            color: white;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 20px rgba(0,0,0,0.15);
+        }
+
+        .label {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .example {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>覚えるまで練習しましょう？</h3>
+
+    <div class="menu-container">
+        <a href="hiragana.html" class="menu-card hiragana-btn">
+            <span class="label">ひらがな</span>
+            <span class="example">あ</span>
+        </a>
+
+        <a href="katakana.html" class="menu-card katakana-btn">
+            <span class="label">カタカナ</span>
+            <span class="example">ア</span>
+        </a>
+    </div>
+
+</body>
+</html>
